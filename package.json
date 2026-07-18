@@ -1,0 +1,9 @@
+{
+  "name": "ink-blog",
+  "version": "1.0.0",
+  "description": "A minimal demo blog built with Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
